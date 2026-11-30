@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply for driving lessons at Safe Road Driving School.">
+  <meta name="author" content="David Ohayi">
+  <title>Apply | Safe Road Driving School</title>
+</head>
+<body>
+  <header>
+    <h1>Lesson Application Form</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="application.html">Apply</a></li>
+        <li><a href="pages/faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <p>Fill in the form below and we will call you to agree a lesson plan. Fields marked as required must be completed.</p>
+
+    <form method="post">
+      <fieldset>
+        <legend>Personal information</legend>
+        <p>
+          <label for="full-name">Full name</label><br>
+          <input type="text" id="full-name" name="full-name" required minlength="2" maxlength="80">
+        </p>
+        <p>
+          <label for="email">Email address</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="phone">Telephone number</label><br>
+          <input type="tel" id="phone" name="phone" required pattern="[0-9+ ]{7,15}" title="Enter 7 to 15 digits. A plus sign and spaces are allowed.">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Lesson details</legend>
+        <p>
+          <label for="package">Lesson package</label><br>
+          <select id="package" name="package" required>
+            <option value="">Select a package</option>
+            <option value="starter">Starter (5 lessons)</option>
+            <option value="standard">Standard (10 lessons)</option>
+            <option value="complete">Complete (20 lessons)</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Type of car</legend>
+          <input type="radio" id="car-manual" name="car-type" value="manual" required>
+          <label for="car-manual">Manual</label>
+          <input type="radio" id="car-automatic" name="car-type" value="automatic">
+          <label for="car-automatic">Automatic</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred days</legend>
+          <input type="checkbox" id="day-weekdays" name="days" value="weekdays">
+          <label for="day-weekdays">Weekdays</label>
+          <input type="checkbox" id="day-saturday" name="days" value="saturday">
+          <label for="day-saturday">Saturday</label>
+        </fieldset>
+
+        <p>
+          <label for="notes">Anything we should know?</label><br>
+          <textarea id="notes" name="notes" rows="4" cols="40" maxlength="500"></textarea>
+        </p>
+      </fieldset>
+
+      <p>
+        <input type="checkbox" id="agreement" name="agreement" required>
+        <label for="agreement">I agree to the school's lesson terms.</label>
+      </p>
+
+      <button type="submit">Submit application</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Safe Road Driving School. Email: <a href="mailto:davidohayi@gmail.com">daviddohayi@gmail.com</a></p>
+  </footer>
+</body>
+</html>
